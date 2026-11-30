@@ -6,14 +6,14 @@
 
   1. [Github体验](https://github.com/gjo4o4/PM-Tasks-/blob/main/考核前期准备/GitHub体验.md)
 
-- ### Week 1🚩
+- ### Week 1
 
-  1. [阅读笔记](https://github.com/gjo4o4/PM-Tasks-/blob/main/Week%201/阅读笔记%20%20《从电子到产品》.md)
-  2. [产品体验文档](https://github.com/gjo4o4/PM-Tasks-/blob/main/Week 1/产品体验文档.md)
+  1. [阅读笔记](https://github.com/gjo4o4/PM-Tasks-/blob/main/阅读笔记%20%20--《从电子到产品》.md)
+  2. [产品体验文档](https://github.com/gjo4o4/PM-Tasks-/blob/main/Week%201/产品体验文档.md)
   
-- ### Week 2
+- ### Week 2🚩
 
-  1. [阅读笔记]()
+  1. [阅读笔记](https://github.com/gjo4o4/PM-Tasks-/blob/main/阅读笔记%20%20--《从电子到产品》.md)
   2. [竟品分析]()
 
 - ### Week 3
