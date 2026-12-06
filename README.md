@@ -14,7 +14,7 @@
 - ### Week 2🚩
 
   1. [阅读笔记](https://github.com/gjo4o4/PM-Tasks/blob/main/阅读笔记%20%20--《从点子到产品》.md)
-  2. [竟品分析]()
+  2. [竟品分析](https://github.com/gjo4o4/PM-Tasks/blob/main/Week%202/竞品分析%20.md)
 
 - ### Week 3
 
